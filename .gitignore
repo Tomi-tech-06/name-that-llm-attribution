@@ -1,0 +1,15 @@
+data/
+artifacts/
+outputs/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+kaggle.json
+*.pt
+*.pth
+*.safetensors
+*.gguf
+*.parquet
+*.zip

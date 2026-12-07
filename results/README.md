@@ -1,0 +1,1 @@
+Recorded results were transcribed from the original saved Kaggle notebook outputs. They are historical evidence, not results from running the new portable audit utilities. No competition datasets, prediction files or model weights are included.

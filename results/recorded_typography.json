@@ -1,0 +1,10 @@
+{
+  "passages": 2699,
+  "spaced_em_dash": 86,
+  "spaced_em_dash_violations": 0,
+  "curly_quotes": 607,
+  "curly_quotes_claude_glm": 0,
+  "em_dash": 1052,
+  "em_dash_gemini": 1,
+  "dash_curly_overlap": 132
+}
